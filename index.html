@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coletivo Semente · Plano Estratégico 2027</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f4ec;--card:#fffdf7;--ink:#222b22;--mute:#5d6a5c;--green:#2f6b3c;--soft:#e4ecda;--line:#d8dccb;--earth:#9a5b2c}
+@media(prefers-color-scheme:dark){:root{--bg:#141a14;--card:#1c241c;--ink:#e6eadf;--mute:#a3ae9e;--green:#93cf8f;--soft:#26332500;--soft:#263325;--line:#334033;--earth:#e0a573}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 'Source Sans 3',system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.2}
+a{color:var(--green);overflow-wrap:anywhere}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--earth);outline-offset:2px}
+aside{position:fixed;inset:0 auto 0 0;width:290px;overflow-y:auto;background:var(--card);border-right:1px solid var(--line);padding:22px 14px}
+.brand{display:block;font:700 20px Fraunces,Georgia,serif;text-decoration:none;margin:0 8px 14px}
+#q{width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-size:15px}
+aside ul{list-style:none;margin:12px 0;padding:0;font-size:15px;line-height:1.35}
+aside li a{display:flex;gap:8px;padding:7px 8px;border-radius:8px;text-decoration:none;color:var(--ink)}
+aside li a span{min-width:20px;color:var(--mute)}
+aside li a:hover,aside li a.on{background:var(--soft)}
+aside li a.on{font-weight:600;color:var(--green)}
+#none{display:none;color:var(--mute);margin:8px;font-size:15px}
+main{margin-left:290px;max-width:920px;padding:30px 44px 80px}
+header{background:var(--soft);border-radius:18px;padding:56px 36px;text-align:center}
+header .ico{font-size:52px}
+header h1{font-size:clamp(34px,6vw,54px);color:var(--green);margin:6px 0;letter-spacing:.02em}
+header em{font-size:20px}
+header p{margin:8px 0;color:var(--mute)}
+header strong{color:var(--ink)}
+.start{display:inline-block;margin-top:16px;background:var(--green);color:var(--bg);padding:10px 22px;border-radius:999px;text-decoration:none;font-weight:600}
+section{padding-top:44px}
+section>h2{font-size:30px;color:var(--green);border-bottom:2px solid var(--line);padding-bottom:10px;margin-top:0}
+section>h2 span{color:var(--earth);margin-right:12px}
+h3{font-size:20px;margin:30px 0 8px}
+li{overflow-wrap:anywhere}li p{margin:4px 0}
+table{width:100%;border-collapse:collapse;background:var(--card);margin:18px 0;font-size:16px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border:1px solid var(--line)}
+th{background:var(--soft)}
+td p{margin:0}
+.cal{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;background:none}
+.cal thead{display:none}.cal tbody{display:contents}
+.cal tr{display:block;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--green);border-radius:12px;padding:14px 16px}
+.cal td{display:block;border:0;padding:0 0 8px}
+.cal td:first-child{font:700 22px Fraunces,Georgia,serif;color:var(--green);padding-bottom:0}
+.cal td:nth-child(2){font-weight:600}
+.cal td:nth-child(n+3)::before{content:attr(data-label);display:block;font-size:13px;color:var(--mute)}
+.pn{display:flex;justify-content:space-between;gap:16px;margin-top:28px;font-size:15px}
+.pn a{text-decoration:none}.pn a:last-child{text-align:right}
+#menu{display:none}
+@media(max-width:860px){
+ aside{transform:translateX(-100%);visibility:hidden;transition:.2s;z-index:3;width:min(300px,85vw);padding-bottom:80px}
+ body.open aside{transform:none;visibility:visible;box-shadow:0 0 40px #0006}
+ #menu{display:block;position:fixed;right:16px;bottom:16px;z-index:4;border:0;border-radius:999px;background:var(--green);color:var(--bg);font:600 16px inherit;padding:12px 20px;box-shadow:0 4px 14px #0004}
+ main{margin:0;padding:16px 16px 90px}
+ header{padding:36px 16px}
+ .tb thead{display:none}
+ .tb,.tb tbody,.tb tr,.tb td{display:block;width:100%}
+ .tb tr{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-bottom:10px;padding:10px 12px}
+ .tb td{border:0;padding:2px 0}
+ .tb td:first-child{font-weight:600;color:var(--green)}
+ .tb td:nth-child(n+2)::before{content:attr(data-label) ": ";font-size:13px;color:var(--mute)}
+}
+</style>
+</head>
+<body id="top">
+<button id="menu" aria-expanded="false">☰ Sumário</button>
+<aside aria-label="Sumário">
+<a class="brand" href="#top">🌱 Coletivo Semente</a>
+<input id="q" type="search" placeholder="Buscar no plano…" aria-label="Buscar no plano">
+<ul><li><a href="#s-apresentacao"><span>1</span>Apresentação</a></li><li><a href="#s-identidade"><span>2</span>Identidade</a></li><li><a href="#s-missao-visao-e-valores"><span>3</span>Missão, visão e valores</a></li><li><a href="#s-objetivos-estrategicos"><span>4</span>Objetivos estratégicos</a></li><li><a href="#s-frentes-de-atuacao"><span>5</span>Frentes de atuação</a></li><li><a href="#s-projetos-estruturantes"><span>6</span>Projetos estruturantes</a></li><li><a href="#s-calendario-socioambiental-2027"><span>7</span>Calendário socioambiental 2027</a></li><li><a href="#s-ciclo-mensal-de-mobilizacao"><span>8</span>Ciclo mensal de mobilização</a></li><li><a href="#s-biblioteca-viva-conhecimento-que-germina"><span>9</span>Biblioteca Viva — Conhecimento que germina</a></li><li><a href="#s-observatorio-ambiental-comunitario"><span>10</span>Observatório Ambiental Comunitário</a></li><li><a href="#s-estrutura-e-organizacao"><span>11</span>Estrutura e organização</a></li><li><a href="#s-parcerias"><span>12</span>Parcerias</a></li><li><a href="#s-plano-de-lancamento-primeiros-90-dias"><span>13</span>Plano de lançamento — primeiros 90 dias</a></li><li><a href="#s-metas-indicativas-para-o-primeiro-ano"><span>14</span>Metas indicativas para o primeiro ano</a></li><li><a href="#s-seguranca-cuidado-e-responsabilidade"><span>15</span>Segurança, cuidado e responsabilidade</a></li><li><a href="#s-formalizacao"><span>16</span>Formalização</a></li><li><a href="#s-comunicacao-e-identidade-publica"><span>17</span>Comunicação e identidade pública</a></li><li><a href="#s-manifesto"><span>18</span>Manifesto</a></li><li><a href="#s-referencias-e-recursos-para-consulta"><span>19</span>Referências e recursos para consulta</a></li></ul>
+<p id="none">Nada encontrado.</p>
+</aside>
+<main>
+<header>
+<div class="ico">🌱</div>
+<h1>COLETIVO SEMENTE</h1>
+<em>Pequenas ações, raízes profundas, grandes transformações</em>
+<p><strong>Plano Estratégico de Fundação • 2027</strong></p>
+<p>Documento-base para mobilização, organização e ação comunitária</p>
+<a class="start" href="#s-apresentacao">Começar a leitura</a>
+</header>
+<section id="s-apresentacao"><h2><span>1</span>Apresentação</h2>
+<p>O Coletivo Semente nasce da vontade de transformar preocupação ambiental em ação comunitária. É uma iniciativa cidadã, colaborativa e aberta, dedicada ao cuidado com o território, à educação ambiental, à mobilização de moradores e à construção de uma comunidade mais sustentável, consciente e resiliente.</p>
+<p>A proposta parte de uma ideia simples: mudanças globais também começam em escala local. Plantar, cultivar, preservar, compartilhar conhecimento, reduzir resíduos e cuidar dos espaços comuns são caminhos para fortalecer vínculos, melhorar a qualidade de vida e contribuir para enfrentar os desafios ambientais e climáticos.</p>
+<p>Este plano reúne a identidade, os objetivos, as frentes de atuação, os projetos prioritários, o calendário temático de 2027, a Biblioteca Viva, a organização de voluntários e um roteiro para os primeiros 90 dias.</p>
+<div class="pn"><a href="#top">← Capa</a><a href="#s-identidade">Identidade →</a></div></section><section id="s-identidade"><h2><span>2</span>Identidade</h2>
+<h3>Nome</h3>
+<p>Coletivo Semente</p>
+<h3>Assinatura</h3>
+<p>Pequenas ações, raízes profundas, grandes transformações.</p>
+<h3>Conceito</h3>
+<p>Semente representa potencial, cuidado, paciência, interdependência e futuro. O coletivo acredita que cada pessoa pode contribuir para mudanças positivas, e que iniciativas pequenas, quando cuidadas e conectadas, podem florescer em transformações comunitárias.</p>
+<h3>Natureza da iniciativa</h3>
+<p>Coletivo comunitário socioambiental, inicialmente informal, aberto à participação voluntária e à construção colaborativa.</p>
+<div class="pn"><a href="#s-apresentacao">← Apresentação</a><a href="#s-missao-visao-e-valores">Missão, visão e valores →</a></div></section><section id="s-missao-visao-e-valores"><h2><span>3</span>Missão, visão e valores</h2>
+<h3>Missão</h3>
+<p>Promover a transformação socioambiental da comunidade por meio da educação, da mobilização cidadã e de ações práticas de cuidado com o meio ambiente, incentivando hábitos sustentáveis, a preservação da biodiversidade e a construção de uma cidade mais resiliente, saudável e consciente.</p>
+<h3>Visão</h3>
+<p>Ser uma comunidade que reconhece seu papel na preservação ambiental, cuida dos espaços coletivos, valoriza a natureza e se mobiliza para construir um futuro sustentável para as próximas gerações.</p>
+<h3>Valores</h3>
+<ul>
+<li><p>Responsabilidade socioambiental: reconhecer os impactos das escolhas individuais e coletivas.</p></li>
+<li><p>Coletividade: mudanças duradouras são construídas em colaboração.</p></li>
+<li><p>Educação: compartilhar conhecimento acessível, inclusivo e baseado em evidências.</p></li>
+<li><p>Inclusão: acolher diferentes idades, experiências, saberes e realidades.</p></li>
+<li><p>Respeito à natureza: valorizar biodiversidade, ecossistemas e seres vivos.</p></li>
+<li><p>Transparência: agir com ética, clareza e responsabilidade.</p></li>
+<li><p>Ação local: transformar preocupações em iniciativas concretas no território.</p></li>
+<li><p>Continuidade: construir ações que possam ser mantidas, cuidadas e compartilhadas.</p></li>
+</ul>
+<div class="pn"><a href="#s-identidade">← Identidade</a><a href="#s-objetivos-estrategicos">Objetivos estratégicos →</a></div></section><section id="s-objetivos-estrategicos"><h2><span>4</span>Objetivos estratégicos</h2>
+<ul>
+<li><p>Promover educação ambiental acessível e participativa.</p></li>
+<li><p>Recuperar, proteger e valorizar espaços naturais e urbanos.</p></li>
+<li><p>Fortalecer práticas comunitárias de sustentabilidade, como hortas, compostagem e consumo consciente.</p></li>
+<li><p>Mobilizar moradores, escolas, empresas, organizações e instituições para ações socioambientais.</p></li>
+<li><p>Contribuir para a resiliência climática local e para a compreensão dos riscos ambientais.</p></li>
+<li><p>Criar e compartilhar uma biblioteca e memória socioambiental comunitária.</p></li>
+<li><p>Documentar desafios, ações, aprendizados e propostas para o território.</p></li>
+</ul>
+<div class="pn"><a href="#s-missao-visao-e-valores">← Missão, visão e valores</a><a href="#s-frentes-de-atuacao">Frentes de atuação →</a></div></section><section id="s-frentes-de-atuacao"><h2><span>5</span>Frentes de atuação</h2>
+<table class="tb">
+
+<thead>
+<tr>
+<th><strong>Frente</strong></th>
+<th><strong>Escopo</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Frente">Arborização e biodiversidade</td>
+<td data-label="Escopo">Plantio e cuidado de espécies nativas; jardins para polinizadores; mapeamento de áreas verdes; educação sobre fauna e flora.</td>
+</tr>
+<tr>
+<td data-label="Frente">Hortas, alimentação e compostagem</td>
+<td data-label="Escopo">Hortas comunitárias e escolares; compostagem; sementes; oficinas de cultivo; alimentação sustentável e PANCs.</td>
+</tr>
+<tr>
+<td data-label="Frente">Águas e espaços naturais</td>
+<td data-label="Escopo">Mutirões seguros; preservação de nascentes e córregos; educação sobre poluição; registros e encaminhamento de problemas.</td>
+</tr>
+<tr>
+<td data-label="Frente">Resíduos e consumo consciente</td>
+<td data-label="Escopo">Coleta articulada de pilhas, baterias e eletrônicos; óleo usado; reciclagem; feiras de troca; redução e reutilização.</td>
+</tr>
+<tr>
+<td data-label="Frente">Educação, cultura e mobilização</td>
+<td data-label="Escopo">Teatro, rodas de conversa, cine-debate, oficinas, jogos, gincanas, campanhas e atividades escolares.</td>
+</tr>
+<tr>
+<td data-label="Frente">Clima, cidadania e sustentabilidade urbana</td>
+<td data-label="Escopo">Adaptação climática; sombra e arborização; água; calor extremo; queimadas; mapeamento participativo; diálogo sobre políticas públicas.</td>
+</tr>
+<tr>
+<td data-label="Frente">Conhecimento e memória</td>
+<td data-label="Escopo">Biblioteca Viva; acervo digital; relatos de experiências; documentação de projetos; observatório ambiental comunitário.</td>
+</tr>
+</tbody>
+</table>
+<div class="pn"><a href="#s-objetivos-estrategicos">← Objetivos estratégicos</a><a href="#s-projetos-estruturantes">Projetos estruturantes →</a></div></section><section id="s-projetos-estruturantes"><h2><span>6</span>Projetos estruturantes</h2>
+<h3>Cidade que Floresce</h3>
+<p>Arborização urbana, espécies nativas, jardins para polinizadores, apadrinhamento e acompanhamento de mudas.</p>
+<p><strong>Indicadores sugeridos:</strong> Mudas plantadas e sobrevivência aos 6 e 12 meses; locais atendidos; voluntários.</p>
+<h3>Bairro que Cultiva</h3>
+<p>Hortas comunitárias e escolares, compostagem, sementes, oficinas e cultivo compartilhado.</p>
+<p><strong>Indicadores sugeridos:</strong> Hortas implantadas e mantidas; participantes; resíduos compostados; produção e distribuição.</p>
+<h3>Guardiões das Águas</h3>
+<p>Cuidado e educação sobre córregos, cachoeiras, nascentes e outros espaços naturais, com segurança e autorização.</p>
+<p><strong>Indicadores sugeridos:</strong> Ações realizadas; resíduos encaminhados; áreas observadas; problemas reportados.</p>
+<h3>Descarte Consciente</h3>
+<p>Campanhas e pontos temporários ou permanentes articulados com operadores de destinação, feiras de troca e informação.</p>
+<p><strong>Indicadores sugeridos:</strong> Volume por categoria; parceiros de destinação; campanhas e participantes.</p>
+<h3>EcoCultura</h3>
+<p>Teatro, contação de histórias, oficinas, jogos, cine-debate, concursos e eventos educativos.</p>
+<p><strong>Indicadores sugeridos:</strong> Eventos; participantes; instituições envolvidas; materiais reutilizáveis produzidos.</p>
+<h3>Cidade Preparada</h3>
+<p>Informação e mobilização sobre riscos climáticos locais, calor, seca, chuva intensa, água, sombra e espaços verdes.</p>
+<p><strong>Indicadores sugeridos:</strong> Problemas mapeados; propostas; ações de adaptação; pessoas alcançadas.</p>
+<h3>Biblioteca Viva</h3>
+<p>Acervo físico e digital, fichas de catalogação, materiais educativos, guias e memória local.</p>
+<p><strong>Indicadores sugeridos:</strong> Materiais catalogados; acessos/empréstimos; guias e registros produzidos.</p>
+<div class="pn"><a href="#s-frentes-de-atuacao">← Frentes de atuação</a><a href="#s-calendario-socioambiental-2027">Calendário socioambiental 2027 →</a></div></section><section id="s-calendario-socioambiental-2027"><h2><span>7</span>Calendário socioambiental 2027</h2>
+<p>O calendário organiza a mobilização em temas mensais. Datas comemorativas funcionam como âncoras, mas as ações devem considerar a realidade local, disponibilidade de parceiros, segurança, sazonalidade e capacidade do grupo. A confirmação das observâncias e datas deve ser feita no planejamento anual.</p>
+<table class="cal">
+
+<thead>
+<tr>
+<th><strong>Mês</strong></th>
+<th><strong>Tema</strong></th>
+<th><strong>Datas/Referências</strong></th>
+<th><strong>Ações sugeridas</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Mês">Janeiro</td>
+<td data-label="Tema">Consumo, resíduos e responsabilidade ambiental</td>
+<td data-label="Datas/Referências">11/01 — Combate à Poluição por Agrotóxicos</td>
+<td data-label="Ações sugeridas">Campanha de consumo consciente; mapa de descarte; divulgação de pontos de coleta.</td>
+</tr>
+<tr>
+<td data-label="Mês">Fevereiro</td>
+<td data-label="Tema">Água e zonas úmidas</td>
+<td data-label="Datas/Referências">02/02 — Dia Mundial das Zonas Úmidas</td>
+<td data-label="Ações sugeridas">Conteúdo sobre água e ecossistemas; identificação de cursos d’água e áreas úmidas locais.</td>
+</tr>
+<tr>
+<td data-label="Mês">Março</td>
+<td data-label="Tema">Água, clima e florestas</td>
+<td data-label="Datas/Referências">21/03 — Dia Internacional das Florestas; 22/03 — Dia Mundial da Água</td>
+<td data-label="Ações sugeridas">Roda de conversa; ação de cuidado em área aquática, após avaliação e autorização; campanha sobre água.</td>
+</tr>
+<tr>
+<td data-label="Mês">Abril</td>
+<td data-label="Tema">Terra, solo e compostagem</td>
+<td data-label="Datas/Referências">15/04 — Dia da Conservação do Solo; 22/04 — Dia da Terra</td>
+<td data-label="Ações sugeridas">Oficina de compostagem; plantio; atividade sobre solo e erosão.</td>
+</tr>
+<tr>
+<td data-label="Mês">Maio</td>
+<td data-label="Tema">Biodiversidade e biomas</td>
+<td data-label="Datas/Referências">22/05 — Dia Internacional da Biodiversidade; 27/05 — Dia da Mata Atlântica</td>
+<td data-label="Ações sugeridas">Observação de espécies; jardim para polinizadores; conteúdo sobre biomas brasileiros.</td>
+</tr>
+<tr>
+<td data-label="Mês">Junho</td>
+<td data-label="Tema">Meio ambiente e mobilização</td>
+<td data-label="Datas/Referências">05/06 — Dia Mundial do Meio Ambiente; 08/06 — Dia Mundial dos Oceanos; 17/06 — Combate à Desertificação e à Seca</td>
+<td data-label="Ações sugeridas">Evento público; feira de trocas; oficina; campanha; apresentação do coletivo.</td>
+</tr>
+<tr>
+<td data-label="Mês">Julho</td>
+<td data-label="Tema">Florestas, agricultura e alimentação</td>
+<td data-label="Datas/Referências">28/07 — Dia do Agricultor</td>
+<td data-label="Ações sugeridas">Visita ou conversa com produtor; oficina de cultivo; valorização de práticas agroecológicas.</td>
+</tr>
+<tr>
+<td data-label="Mês">Agosto</td>
+<td data-label="Tema">Ar, poluição e saúde ambiental</td>
+<td data-label="Datas/Referências">09/08 — Dia Interamericano da Qualidade do Ar (referência a confirmar)</td>
+<td data-label="Ações sugeridas">Campanha sobre queimadas, fumaça, qualidade do ar e impactos; diálogo com especialistas.</td>
+</tr>
+<tr>
+<td data-label="Mês">Setembro</td>
+<td data-label="Tema">Árvores, fauna e biodiversidade</td>
+<td data-label="Datas/Referências">05/09 — Dia da Amazônia; 11/09 — Dia do Cerrado; 21/09 — Dia da Árvore</td>
+<td data-label="Ações sugeridas">Plantio de nativas; acompanhamento de mudas; observação da biodiversidade local.</td>
+</tr>
+<tr>
+<td data-label="Mês">Outubro</td>
+<td data-label="Tema">Animais, polinizadores e educação</td>
+<td data-label="Datas/Referências">05/10 — Dia das Aves; datas locais de educação ambiental</td>
+<td data-label="Ações sugeridas">Oficina, teatro ou gincana; atividade de observação de aves e polinizadores.</td>
+</tr>
+<tr>
+<td data-label="Mês">Novembro</td>
+<td data-label="Tema">Clima, cidadania e futuro</td>
+<td data-label="Datas/Referências">Tema de mobilização sobre clima e políticas ambientais; acompanhar agendas globais do ano</td>
+<td data-label="Ações sugeridas">Roda sobre clima; mapa de desafios locais; propostas e campanha de resiliência.</td>
+</tr>
+<tr>
+<td data-label="Mês">Dezembro</td>
+<td data-label="Tema">Cuidado, comunidade e retrospectiva</td>
+<td data-label="Datas/Referências">15/12 — Dia do Jardineiro (referência)</td>
+<td data-label="Ações sugeridas">Celebração; prestação de contas; reconhecimento de voluntários; planejamento e troca de sementes.</td>
+</tr>
+</tbody>
+</table>
+<div class="pn"><a href="#s-projetos-estruturantes">← Projetos estruturantes</a><a href="#s-ciclo-mensal-de-mobilizacao">Ciclo mensal de mobilização →</a></div></section><section id="s-ciclo-mensal-de-mobilizacao"><h2><span>8</span>Ciclo mensal de mobilização</h2>
+<p><strong>Semana 1 — Aprender:</strong> Publicar conteúdos, selecionar materiais da Biblioteca Viva e compartilhar referências.</p>
+<p><strong>Semana 2 — Conversar:</strong> Roda, palestra, cine-debate, oficina ou encontro comunitário.</p>
+<p><strong>Semana 3 — Agir:</strong> Mutirão, plantio, coleta, campanha, atividade escolar ou ação comunitária.</p>
+<p><strong>Semana 4 — Compartilhar:</strong> Documentar resultados, atualizar a biblioteca, agradecer parceiros e divulgar próximos passos.</p>
+<p>O ciclo é flexível: não é obrigatório realizar quatro atividades mensais. A prioridade é manter ritmo sustentável e evitar sobrecarga.</p>
+<div class="pn"><a href="#s-calendario-socioambiental-2027">← Calendário socioambiental 2027</a><a href="#s-biblioteca-viva-conhecimento-que-germina">Biblioteca Viva — Conhecimento que germina →</a></div></section><section id="s-biblioteca-viva-conhecimento-que-germina"><h2><span>9</span>Biblioteca Viva — Conhecimento que germina</h2>
+<p>A Biblioteca Viva será um acervo comunitário físico, digital ou híbrido, para facilitar o acesso e o compartilhamento de conhecimentos, referências, experiências e recursos sobre sustentabilidade e meio ambiente.</p>
+<h3>Missão da Biblioteca Viva</h3>
+<p>Promover o acesso democrático ao conhecimento socioambiental por meio do compartilhamento de livros, materiais educativos, pesquisas, experiências e recursos, incentivando o aprendizado coletivo e a transformação do conhecimento em ações práticas.</p>
+<h3>Categorias do acervo</h3>
+<ul>
+<li><p>Clima: mudanças climáticas, mitigação, adaptação e eventos extremos.</p></li>
+<li><p>Água: rios, nascentes, saneamento, conservação e bacias.</p></li>
+<li><p>Biodiversidade: fauna, flora, polinizadores, espécies nativas e conservação.</p></li>
+<li><p>Florestas: arborização, restauração e biomas.</p></li>
+<li><p>Agricultura: hortas, agroecologia, permacultura, compostagem e PANCs.</p></li>
+<li><p>Resíduos: reciclagem, logística reversa, reutilização e redução.</p></li>
+<li><p>Educação: jogos, atividades, cursos, cartilhas e projetos pedagógicos.</p></li>
+<li><p>Sociedade: justiça ambiental, políticas públicas e cidadania.</p></li>
+<li><p>Consumo: economia circular e escolhas sustentáveis.</p></li>
+<li><p>Saberes locais: histórias, práticas, memórias, registros e experiências comunitárias.</p></li>
+</ul>
+<h3>Tipos de material</h3>
+<ul>
+<li><p>Livros físicos para empréstimo ou consulta.</p></li>
+<li><p>Cartilhas, guias, infográficos e materiais de órgãos públicos.</p></li>
+<li><p>Links para artigos, pesquisas, documentários, podcasts e cursos gratuitos.</p></li>
+<li><p>Materiais educativos e jogos.</p></li>
+<li><p>Registros e guias produzidos pelo próprio coletivo.</p></li>
+<li><p>Relatos de moradores, fotografias e memória ambiental local.</p></li>
+</ul>
+<h3>Ficha de catalogação</h3>
+<table class="tb">
+
+<thead>
+<tr>
+<th><strong>Campo</strong></th>
+<th><strong>Descrição</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Campo">Título</td>
+<td data-label="Descrição">Nome do material</td>
+</tr>
+<tr>
+<td data-label="Campo">Autor / instituição</td>
+<td data-label="Descrição">Pessoa, organização ou editora</td>
+</tr>
+<tr>
+<td data-label="Campo">Tipo</td>
+<td data-label="Descrição">Livro, artigo, vídeo, cartilha, curso, guia etc.</td>
+</tr>
+<tr>
+<td data-label="Campo">Categoria</td>
+<td data-label="Descrição">Tema principal do acervo</td>
+</tr>
+<tr>
+<td data-label="Campo">Ano</td>
+<td data-label="Descrição">Ano de publicação, se disponível</td>
+</tr>
+<tr>
+<td data-label="Campo">Link / localização</td>
+<td data-label="Descrição">URL, local físico ou referência</td>
+</tr>
+<tr>
+<td data-label="Campo">Resumo</td>
+<td data-label="Descrição">Descrição breve</td>
+</tr>
+<tr>
+<td data-label="Campo">Público</td>
+<td data-label="Descrição">Público sugerido</td>
+</tr>
+<tr>
+<td data-label="Campo">Acesso</td>
+<td data-label="Descrição">Livre, empréstimo, consulta etc.</td>
+</tr>
+<tr>
+<td data-label="Campo">Tema mensal</td>
+<td data-label="Descrição">Tema do calendário associado</td>
+</tr>
+<tr>
+<td data-label="Campo">Uso sugerido</td>
+<td data-label="Descrição">Oficina, campanha, leitura, aula etc.</td>
+</tr>
+</tbody>
+</table>
+<h3>Organização digital inicial</h3>
+<ul>
+<li><p>Pasta raiz: Biblioteca Viva.</p></li>
+<li><p>Subpastas por categoria e/ou ano.</p></li>
+<li><p>Planilha ou catálogo indexado com ficha de cada material.</p></li>
+<li><p>Página pública de curadoria com links e materiais de acesso legal.</p></li>
+<li><p>Pasta separada para materiais produzidos pelo coletivo, registros e guias de projetos.</p></li>
+</ul>
+<p>Respeitar direitos autorais, licenças, privacidade e consentimento para registros de pessoas. Preferir materiais de acesso legal, licenças abertas e links para fontes originais.</p>
+<div class="pn"><a href="#s-ciclo-mensal-de-mobilizacao">← Ciclo mensal de mobilização</a><a href="#s-observatorio-ambiental-comunitario">Observatório Ambiental Comunitário →</a></div></section><section id="s-observatorio-ambiental-comunitario"><h2><span>10</span>Observatório Ambiental Comunitário</h2>
+<p>Uma iniciativa de registro participativo de desafios e riquezas ambientais do território. O observatório não substitui fiscalização, estudos técnicos ou órgãos públicos: organiza observações comunitárias, documentação e encaminhamentos.</p>
+<ul>
+<li><p>Pontos de descarte irregular.</p></li>
+<li><p>Áreas com pouca sombra ou arborização.</p></li>
+<li><p>Árvores plantadas e seu acompanhamento.</p></li>
+<li><p>Nascentes, córregos e cursos d’água conhecidos.</p></li>
+<li><p>Erosão, alagamentos ou outros problemas visíveis.</p></li>
+<li><p>Queimadas e ocorrências ambientais observadas.</p></li>
+<li><p>Biodiversidade local e observações de espécies.</p></li>
+<li><p>Hortas e iniciativas comunitárias.</p></li>
+<li><p>Espaços públicos com potencial para melhorias ambientais.</p></li>
+</ul>
+<p>Produto anual possível: Retrato Ambiental Comunitário — relatório de observações, ações, aprendizados, desafios e propostas. Evitar expor dados pessoais, locais sensíveis de espécies ou informações que possam aumentar riscos.</p>
+<div class="pn"><a href="#s-biblioteca-viva-conhecimento-que-germina">← Biblioteca Viva — Conhecimento que germina</a><a href="#s-estrutura-e-organizacao">Estrutura e organização →</a></div></section><section id="s-estrutura-e-organizacao"><h2><span>11</span>Estrutura e organização</h2>
+<p>A estrutura inicial é horizontal, participativa e flexível. Papéis podem ser compartilhados ou rotativos; frentes de trabalho se organizam conforme interesse, disponibilidade e competências.</p>
+<table class="tb">
+
+<thead>
+<tr>
+<th><strong>Papel / frente</strong></th>
+<th><strong>Responsabilidades</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Papel / frente">Articulação</td>
+<td data-label="Responsabilidades">Facilitar reuniões, conectar pessoas e apoiar decisões.</td>
+</tr>
+<tr>
+<td data-label="Papel / frente">Coordenação de projetos</td>
+<td data-label="Responsabilidades">Organizar objetivos, cronograma, responsáveis e acompanhamento.</td>
+</tr>
+<tr>
+<td data-label="Papel / frente">Comunicação</td>
+<td data-label="Responsabilidades">Divulgação, campanhas, redes, materiais e registros.</td>
+</tr>
+<tr>
+<td data-label="Papel / frente">Parcerias</td>
+<td data-label="Responsabilidades">Contato com escolas, instituições, empresas, organizações e poder público.</td>
+</tr>
+<tr>
+<td data-label="Papel / frente">Gestão e transparência</td>
+<td data-label="Responsabilidades">Organizar recursos, materiais, registros, prestação de contas e documentos.</td>
+</tr>
+<tr>
+<td data-label="Papel / frente">Acolhimento de voluntários</td>
+<td data-label="Responsabilidades">Receber participantes, orientar, distribuir tarefas e acompanhar experiência.</td>
+</tr>
+</tbody>
+</table>
+<h3>Frentes de trabalho</h3>
+<ul>
+<li><p>Natureza: arborização, biodiversidade, água e espaços naturais.</p></li>
+<li><p>Comunidade: hortas, compostagem, bairros e voluntariado.</p></li>
+<li><p>Educação: escolas, cultura, oficinas e campanhas.</p></li>
+<li><p>Resíduos: reciclagem, pontos de coleta e consumo.</p></li>
+<li><p>Clima: resiliência, mapeamento e mobilização.</p></li>
+<li><p>Comunicação e Biblioteca Viva: conteúdo, acervo e memória.</p></li>
+</ul>
+<h3>Ritmo de funcionamento</h3>
+<ul>
+<li><p>Reunião mensal de planejamento e acompanhamento.</p></li>
+<li><p>Uma ação prática ou atividade principal por mês, conforme capacidade.</p></li>
+<li><p>Uma campanha ou série de conteúdos temáticos por mês.</p></li>
+<li><p>Grupos de trabalho voluntários para projetos.</p></li>
+<li><p>Planejamento trimestral e retrospectiva.</p></li>
+<li><p>Registro de decisões, resultados, aprendizados e próximos passos.</p></li>
+</ul>
+<h3>Acordo de convivência</h3>
+<ul>
+<li><p>Respeito, escuta e diálogo.</p></li>
+<li><p>Não discriminação e acolhimento.</p></li>
+<li><p>Decisões transparentes e participação.</p></li>
+<li><p>Responsabilidades compartilhadas e prevenção de sobrecarga.</p></li>
+<li><p>Compromisso com informação confiável.</p></li>
+<li><p>Segurança e cuidado nas ações.</p></li>
+<li><p>Uso responsável de recursos, imagens e dados.</p></li>
+<li><p>Conflitos tratados com diálogo e mecanismos acordados.</p></li>
+</ul>
+<div class="pn"><a href="#s-observatorio-ambiental-comunitario">← Observatório Ambiental Comunitário</a><a href="#s-parcerias">Parcerias →</a></div></section><section id="s-parcerias"><h2><span>12</span>Parcerias</h2>
+<table class="tb">
+
+<thead>
+<tr>
+<th><strong>Parceiro potencial</strong></th>
+<th><strong>Contribuições possíveis</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Parceiro potencial">Prefeitura / Meio Ambiente</td>
+<td data-label="Contribuições possíveis">Autorizações, orientação, mudas, apoio técnico e articulação.</td>
+</tr>
+<tr>
+<td data-label="Parceiro potencial">Secretaria de Educação e escolas</td>
+<td data-label="Contribuições possíveis">Projetos pedagógicos, hortas, oficinas e mobilização.</td>
+</tr>
+<tr>
+<td data-label="Parceiro potencial">Universidades e pesquisadores</td>
+<td data-label="Contribuições possíveis">Orientação científica, palestras, extensão e formação.</td>
+</tr>
+<tr>
+<td data-label="Parceiro potencial">Viveiros</td>
+<td data-label="Contribuições possíveis">Mudas, orientação sobre espécies e apoio a plantios.</td>
+</tr>
+<tr>
+<td data-label="Parceiro potencial">Cooperativas e operadores</td>
+<td data-label="Contribuições possíveis">Destinação adequada, orientação e campanhas de resíduos.</td>
+</tr>
+<tr>
+<td data-label="Parceiro potencial">Associações de bairro</td>
+<td data-label="Contribuições possíveis">Mobilização, identificação de demandas e espaços.</td>
+</tr>
+<tr>
+<td data-label="Parceiro potencial">Comércio e empresas</td>
+<td data-label="Contribuições possíveis">Materiais, apoio, patrocínio e voluntariado.</td>
+</tr>
+<tr>
+<td data-label="Parceiro potencial">Artistas e grupos culturais</td>
+<td data-label="Contribuições possíveis">Teatro, música, oficinas e comunicação criativa.</td>
+</tr>
+<tr>
+<td data-label="Parceiro potencial">Especialistas e serviços de segurança</td>
+<td data-label="Contribuições possíveis">Orientação para ações com riscos, espaços naturais e logística.</td>
+</tr>
+</tbody>
+</table>
+<p>Parcerias devem ser transparentes, coerentes com os valores do coletivo e avaliadas quanto a riscos, conflitos de interesse, impacto e destinação dos recursos.</p>
+<div class="pn"><a href="#s-estrutura-e-organizacao">← Estrutura e organização</a><a href="#s-plano-de-lancamento-primeiros-90-dias">Plano de lançamento — primeiros 90 dias →</a></div></section><section id="s-plano-de-lancamento-primeiros-90-dias"><h2><span>13</span>Plano de lançamento — primeiros 90 dias</h2>
+<table class="tb">
+
+<thead>
+<tr>
+<th><strong>Período</strong></th>
+<th><strong>Prioridades</strong></th>
+<th><strong>Entregáveis</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Período">Dias 1–30: Fundação</td>
+<td data-label="Prioridades">Convidar 5–10 pessoas; reunião inicial; identidade; manifesto; levantamento de problemas e parceiros; escolha da primeira ação.</td>
+<td data-label="Entregáveis">Grupo fundador; documento-base; lista de contatos; calendário inicial; ação definida.</td>
+</tr>
+<tr>
+<td data-label="Período">Dias 31–60: Primeira ação</td>
+<td data-label="Prioridades">Realizar mutirão; comunicar; registrar; acolher participantes; retrospectiva.</td>
+<td data-label="Entregáveis">Ação documentada; fotos autorizadas; resultados; lista de voluntários; aprendizados.</td>
+</tr>
+<tr>
+<td data-label="Período">Dias 61–90: Consolidação</td>
+<td data-label="Prioridades">Escolher 2 projetos prioritários; buscar parceiros; segunda ação; montar acervo inicial; planejar trimestre.</td>
+<td data-label="Entregáveis">Plano trimestral; Biblioteca Viva inicial; parceiros; calendário; apresentação pública.</td>
+</tr>
+</tbody>
+</table>
+<h3>Sugestão de primeira ação</h3>
+<p>Mutirão Nossa Cidade, Nosso Cuidado: escolher espaço público com autorização e avaliação de riscos; organizar coleta segura; encaminhar resíduos; realizar conversa breve sobre cuidado com espaços comuns; documentar antes e depois; convidar para a próxima atividade.</p>
+<p>A limpeza não deve envolver resíduos perigosos, animais, estruturas contaminadas ou intervenções que danifiquem habitats. Usar equipamentos adequados, planejamento, autorização e orientação técnica quando necessária.</p>
+<div class="pn"><a href="#s-parcerias">← Parcerias</a><a href="#s-metas-indicativas-para-o-primeiro-ano">Metas indicativas para o primeiro ano →</a></div></section><section id="s-metas-indicativas-para-o-primeiro-ano"><h2><span>14</span>Metas indicativas para o primeiro ano</h2>
+<table class="tb">
+
+<thead>
+<tr>
+<th><strong>Indicador</strong></th>
+<th><strong>Meta de referência</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Indicador">Voluntários cadastrados</td>
+<td data-label="Meta de referência">30</td>
+</tr>
+<tr>
+<td data-label="Indicador">Voluntários ativos</td>
+<td data-label="Meta de referência">10</td>
+</tr>
+<tr>
+<td data-label="Indicador">Ações realizadas</td>
+<td data-label="Meta de referência">12</td>
+</tr>
+<tr>
+<td data-label="Indicador">Escolas ou instituições parceiras</td>
+<td data-label="Meta de referência">3</td>
+</tr>
+<tr>
+<td data-label="Indicador">Hortas apoiadas ou implantadas</td>
+<td data-label="Meta de referência">2</td>
+</tr>
+<tr>
+<td data-label="Indicador">Mudas plantadas</td>
+<td data-label="Meta de referência">100, com acompanhamento</td>
+</tr>
+<tr>
+<td data-label="Indicador">Campanhas de resíduos</td>
+<td data-label="Meta de referência">4</td>
+</tr>
+<tr>
+<td data-label="Indicador">Oficinas educativas</td>
+<td data-label="Meta de referência">6</td>
+</tr>
+<tr>
+<td data-label="Indicador">Mutirões</td>
+<td data-label="Meta de referência">4</td>
+</tr>
+<tr>
+<td data-label="Indicador">Parcerias</td>
+<td data-label="Meta de referência">5</td>
+</tr>
+<tr>
+<td data-label="Indicador">Materiais catalogados na Biblioteca Viva</td>
+<td data-label="Meta de referência">50</td>
+</tr>
+</tbody>
+</table>
+<p>Metas devem ser revisadas após os primeiros três meses. A qualidade, segurança e continuidade das ações são mais importantes do que atingir números.</p>
+<div class="pn"><a href="#s-plano-de-lancamento-primeiros-90-dias">← Plano de lançamento — primeiros 90 dias</a><a href="#s-seguranca-cuidado-e-responsabilidade">Segurança, cuidado e responsabilidade →</a></div></section><section id="s-seguranca-cuidado-e-responsabilidade"><h2><span>15</span>Segurança, cuidado e responsabilidade</h2>
+<ul>
+<li><p>Avaliar riscos, clima, acesso, ferramentas e condições de cada ação.</p></li>
+<li><p>Obter autorização para intervenções em espaços públicos ou privados.</p></li>
+<li><p>Priorizar espécies nativas e adequadas, orientação técnica e acompanhamento de plantios.</p></li>
+<li><p>Definir destino e parceiros antes de iniciar coleta de resíduos.</p></li>
+<li><p>Não manipular resíduos perigosos, químicos, desconhecidos ou contaminados.</p></li>
+<li><p>Estabelecer protocolo para crianças, consentimento de responsáveis e uso de imagens.</p></li>
+<li><p>Respeitar privacidade, dados pessoais e localização de espécies sensíveis.</p></li>
+<li><p>Registrar incidentes e rever procedimentos.</p></li>
+<li><p>Evitar ações que dependam de uma única pessoa; distribuir tarefas e responsabilidades.</p></li>
+</ul>
+<div class="pn"><a href="#s-metas-indicativas-para-o-primeiro-ano">← Metas indicativas para o primeiro ano</a><a href="#s-formalizacao">Formalização →</a></div></section><section id="s-formalizacao"><h2><span>16</span>Formalização</h2>
+<p>O coletivo pode iniciar de maneira informal, com acordos claros, organização, transparência e participação. A formalização como associação pode ser avaliada quando houver necessidade de receber recursos institucionalmente, participar de editais, firmar convênios, abrir conta ou estabelecer responsabilidades jurídicas. Nessa etapa, consultar orientação jurídica, contábil e cartorial.</p>
+<p>A Política Nacional de Educação Ambiental (Lei nº 9.795/1999) pode ser uma referência para ações de educação ambiental e participação cidadã. Consultar o texto legal atualizado e orientações pertinentes antes de elaborar programas institucionais.</p>
+<div class="pn"><a href="#s-seguranca-cuidado-e-responsabilidade">← Segurança, cuidado e responsabilidade</a><a href="#s-comunicacao-e-identidade-publica">Comunicação e identidade pública →</a></div></section><section id="s-comunicacao-e-identidade-publica"><h2><span>17</span>Comunicação e identidade pública</h2>
+<p>A comunicação deve ser acolhedora, prática, educativa, transparente e orientada à participação.</p>
+<h3>Pilares de conteúdo</h3>
+<ul>
+<li><p>O problema: por que o tema importa?</p></li>
+<li><p>Conhecimento: explicações, referências e curiosidades.</p></li>
+<li><p>A ação: o que estamos fazendo e como participar?</p></li>
+<li><p>O resultado: o que aconteceu, o que mudou e o que aprendemos?</p></li>
+<li><p>Convite: próximos encontros, voluntariado e parcerias.</p></li>
+</ul>
+<h3>Mensagem de apresentação</h3>
+<p>Somos o Coletivo Semente, uma iniciativa comunitária que acredita que cuidar do meio ambiente começa no lugar onde vivemos. Queremos reunir pessoas, compartilhar conhecimento e transformar ideias em ações: plantar, cultivar, cuidar dos espaços naturais, reduzir resíduos, aprender e mobilizar. Pequenas ações, raízes profundas, grandes transformações. Venha semear com a gente.</p>
+<div class="pn"><a href="#s-formalizacao">← Formalização</a><a href="#s-manifesto">Manifesto →</a></div></section><section id="s-manifesto"><h2><span>18</span>Manifesto</h2>
+<p>Acreditamos que cuidar do planeta começa no lugar onde vivemos.</p>
+<p>Nas ruas, nos bairros, nas escolas, nos quintais, nas praças, nas águas e nas relações que construímos.</p>
+<p>Acreditamos que conhecimento compartilhado transforma preocupação em possibilidade, e que a ação coletiva pode criar espaços mais verdes, saudáveis, justos e preparados para o futuro.</p>
+<p>Não precisamos esperar por grandes gestos. Podemos começar com uma semente, uma conversa, uma muda, uma horta, uma escolha, uma mão estendida.</p>
+<p>Somos pessoas diferentes, com experiências e saberes diferentes, unidas pelo desejo de cuidar.</p>
+<p>Somos o Coletivo Semente.</p>
+<p>Pequenas ações, raízes profundas, grandes transformações.</p>
+<div class="pn"><a href="#s-comunicacao-e-identidade-publica">← Comunicação e identidade pública</a><a href="#s-referencias-e-recursos-para-consulta">Referências e recursos para consulta →</a></div></section><section id="s-referencias-e-recursos-para-consulta"><h2><span>19</span>Referências e recursos para consulta</h2>
+<p>Fontes de referência para calendário, educação e orientação ambiental (verificar atualizações e materiais locais):</p>
+<ul>
+<li><p>Ministério do Meio Ambiente e Mudança do Clima (MMA) — calendário e materiais de educação ambiental: <a href="https://www.gov.br/mma/">https://www.gov.br/mma/</a></p></li>
+<li><p>Política Nacional de Educação Ambiental — Lei nº 9.795/1999: <a href="https://www.planalto.gov.br/ccivil_03/leis/l9795.htm">https://www.planalto.gov.br/ccivil_03/leis/l9795.htm</a></p></li>
+<li><p>ODS da ONU — Objetivos de Desenvolvimento Sustentável: <a href="https://brasil.un.org/pt-br/sdgs">https://brasil.un.org/pt-br/sdgs</a></p></li>
+<li><p>Instituições locais, universidades, órgãos ambientais, cooperativas e organizações da sociedade civil: mapear e validar referências conforme os temas e ações.</p></li>
+</ul>
+<p>Este documento é uma proposta inicial de planejamento e deve ser adaptado à realidade, às prioridades, aos recursos e à participação da comunidade.</p>
+<div class="pn"><a href="#s-manifesto">← Manifesto</a><a href="#top">Voltar ao início ↑</a></div></section>
+</main>
+<script>
+const links=[...document.querySelectorAll('aside li a')],secs=[...document.querySelectorAll('section')];
+const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const text=secs.map(s=>norm([...s.children].filter(e=>!e.classList.contains('pn')).map(e=>e.textContent).join(' ')));
+q.oninput=()=>{const v=norm(q.value.trim());let n=0;links.forEach((a,i)=>{const ok=text[i].includes(v);a.parentNode.hidden=!ok;n+=ok});none.style.display=n?'none':'block'};
+function spy(){let c=-1;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<140)c=i});if(innerHeight+scrollY>=document.body.scrollHeight-4)c=secs.length-1;links.forEach((a,i)=>a.classList.toggle('on',i===c))}
+addEventListener('scroll',spy,{passive:true});spy();
+function drawer(o){document.body.classList.toggle('open',o);menu.setAttribute('aria-expanded',o);menu.textContent=o?'✕ Fechar':'☰ Sumário'}
+menu.onclick=()=>drawer(!document.body.classList.contains('open'));
+links.forEach(a=>a.addEventListener('click',()=>drawer(false)));
+addEventListener('keydown',e=>{if(e.key==='Escape')drawer(false)});
+</script>
+</body>
+</html>
